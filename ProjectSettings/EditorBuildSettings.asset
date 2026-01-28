@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: "Assets/Lab 7 \u2013 Video Events & Control.unity"
+    guid: c766b8b6213007642a94a5b801865077
+  - enabled: 1
+    path: "Assets/Mini Project \u2013 Intro Cutscene Game.unity"
+    guid: e79cd2c11adef3b4c97157a21493c19e
+  - enabled: 1
+    path: Assets/GameScene.unity
+    guid: e4621e8230077864b89dca25169ade37
+  m_configObjects: {}
